@@ -4,8 +4,7 @@
 
 from typing import Optional
 from biobb_common.generic.biobb_object import BiobbObject, launcher
-from biobb_common.tools import file_utils as fu
-from biobb_analysis.ambertools.common import get_default_value, check_in_path
+from biobb_analysis.ambertools.common import check_in_path
 
 
 class CpptrajInput(BiobbObject):
@@ -41,37 +40,16 @@ class CpptrajInput(BiobbObject):
 
     """
 
-    def __init__(self, input_instructions_path: Optional[str] = None, properties: Optional[dict] = None, **kwargs) -> None:
+    def __init__(self, input_instructions_path: str, properties: Optional[dict] = None, **kwargs) -> None:
         super().__init__(**locals())
-
-        # Properties specific for BB
-        self.input_top_path = kwargs.get('input_top_path')
-        self.input_traj_path = kwargs.get('input_traj_path')
-        self.output_cpptraj_path = kwargs.get('output_cpptraj_path')
-
-    def create_instrucions_file(self):
-        """ Creates an input file using paths provideed in the configuration file (only used for test purposes) """
-        instructions_list = []
-        output_instructions_path = fu.create_name(prefix=self.prefix, step=self.step, name=get_default_value("instructions_file"))
-
-        instructions_list.append('parm ' + str(self.input_top_path))
-        instructions_list.append('trajin ' + str(self.input_traj_path))
-        instructions_list.append('trajout ' + str(self.output_cpptraj_path) + ' ' + get_default_value("format"))
-
-        with open(output_instructions_path, 'w') as mdp:
-            for line in instructions_list:
-                mdp.write(line.strip() + '\n')
-
-        return output_instructions_path
 
     def run(self) -> None:
         """Execute the :class:`CpptrajInput <ambertools.cpptraj_input.CpptrajInput>` object."""
-
-        output_instructions_path = self.stage_io_dict["in"].get('input_instructions_path') or self.create_instrucions_file()
-        check_in_path(output_instructions_path, self.out_log, self.__class__.__name__)
+        # The given file: stage_io_dict has only its name in the sandbox, where cpptraj runs
+        check_in_path(self.io_dict["in"]["input_instructions_path"], self.out_log, self.__class__.__name__)
 
         # create cmd and launch execution
-        self.cmd = [self.binary_path, '-i', output_instructions_path]
+        self.cmd = [self.binary_path, '-i', self.stage_io_dict["in"]["input_instructions_path"]]
         # Run Biobb block
         self.run_biobb()
 
