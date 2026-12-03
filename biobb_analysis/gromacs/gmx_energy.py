@@ -14,7 +14,7 @@ from biobb_analysis.gromacs.common import (
 
 
 class GMXEnergy(BiobbObject):
-    """
+    r"""
     | biobb_analysis GMXEnergy
     | Wrapper of the GROMACS energy module for extracting energy components from a given GROMACS energy file.
     | `GROMACS energy <http://manual.gromacs.org/current/onlinehelp/gmx-energy.html>`_ extracts energy components from an energy file. The user is prompted to interactively select the desired energy terms.
