@@ -823,6 +823,64 @@ cpptraj_image --config config_cpptraj_image.yml --input_top_path cpptraj.parm.to
 cpptraj_image --config config_cpptraj_image.json --input_top_path cpptraj.parm.top --input_traj_path cpptraj.traj.dcd --output_cpptraj_path ref_cpptraj.image.netcdf
 ```
 
+## Cpptraj_input
+Wrapper of the Ambertools Cpptraj module for performing multiple analysis and trajectory operations of a given trajectory.
+### Get help
+Command:
+```python
+cpptraj_input -h
+```
+    usage: cpptraj_input [-h] [-c CONFIG] -i INPUT_INSTRUCTIONS_PATH
+    
+    Wrapper of the Ambertools Cpptraj module for performing multiple analysis and trajectory operations of a given trajectory.
+    Cpptraj (the successor to ptraj) is the main program in Ambertools for processing coordinate trajectories and data files. The parameter names and defaults are the same as the ones in the official Cpptraj manual.
+    
+    options:
+      -h, --help            show this help message and exit
+      -c CONFIG, --config CONFIG
+                            This file can be a YAML file, JSON file or JSON string
+    
+    required arguments:
+      -i INPUT_INSTRUCTIONS_PATH, --input_instructions_path INPUT_INSTRUCTIONS_PATH
+                            Path of the instructions file. Accepted formats: in.
+### I / O Arguments
+Syntax: input_argument (datatype) : Definition
+
+Config input / output arguments for this building block:
+* **input_instructions_path** (*string*): Path of the instructions file. File type: input. [Sample file](https://github.com/bioexcel/biobb_analysis/raw/master/biobb_analysis/test/data/ambertools/cpptraj.in). Accepted formats: IN
+### Config
+Syntax: input_parameter (datatype) - (default_value) Definition
+
+Config parameters for this building block:
+* **binary_path** (*string*): (cpptraj) Path to the cpptraj executable binary.
+* **remove_tmp** (*boolean*): (True) Remove temporal files.
+* **restart** (*boolean*): (False) Do not execute if output files exist.
+* **sandbox_path** (*string*): (./) Parent path to the sandbox directory.
+### YAML
+#### [Common config file](https://github.com/bioexcel/biobb_analysis/blob/master/biobb_analysis/test/data/config/config_cpptraj_input.yml)
+```python
+properties:
+  remove_tmp: true
+
+```
+#### Command line
+```python
+cpptraj_input --config config_cpptraj_input.yml --input_instructions_path cpptraj.in
+```
+### JSON
+#### [Common config file](https://github.com/bioexcel/biobb_analysis/blob/master/biobb_analysis/test/data/config/config_cpptraj_input.json)
+```python
+{
+  "properties": {
+    "remove_tmp": true
+  }
+}
+```
+#### Command line
+```python
+cpptraj_input --config config_cpptraj_input.json --input_instructions_path cpptraj.in
+```
+
 ## Cpptraj_mask
 Wrapper of the Ambertools Cpptraj module for extracting a selection of atoms from a given cpptraj compatible trajectory.
 ### Get help

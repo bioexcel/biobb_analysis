@@ -29,6 +29,7 @@ setuptools.setup(
             "cpptraj_convert = biobb_analysis.ambertools.cpptraj_convert:CpptrajConvert.main",
             "cpptraj_dry = biobb_analysis.ambertools.cpptraj_dry:CpptrajDry.main",
             "cpptraj_image = biobb_analysis.ambertools.cpptraj_image:CpptrajImage.main",
+            "cpptraj_input = biobb_analysis.ambertools.cpptraj_input:CpptrajInput.main",
             "cpptraj_mask = biobb_analysis.ambertools.cpptraj_mask:CpptrajMask.main",
             "cpptraj_rgyr = biobb_analysis.ambertools.cpptraj_rgyr:CpptrajRgyr.main",
             "cpptraj_rms = biobb_analysis.ambertools.cpptraj_rms:CpptrajRms.main",
