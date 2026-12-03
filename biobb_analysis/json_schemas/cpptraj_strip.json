@@ -324,7 +324,7 @@
                 },
                 "mask": {
                     "type": "string",
-                    "default": "all-atoms",
+                    "default": null,
                     "wf_prop": false,
                     "description": "Mask definition. ",
                     "enum": [

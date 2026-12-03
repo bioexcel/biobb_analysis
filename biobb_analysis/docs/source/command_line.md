@@ -1623,7 +1623,7 @@ Config parameters for this building block:
 * **start** (*integer*): (1) Starting frame for slicing.
 * **end** (*integer*): (-1) Ending frame for slicing.
 * **steps** (*integer*): (1) Step for slicing.
-* **mask** (*string*): (all-atoms) Mask definition. 
+* **mask** (*string*): (None) Mask definition. 
 * **format** (*string*): (netcdf) Output trajectory format. 
 * **binary_path** (*string*): (cpptraj) Path to the cpptraj executable binary.
 * **remove_tmp** (*boolean*): (True) Remove temporal files.
