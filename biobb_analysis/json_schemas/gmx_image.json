@@ -733,9 +733,9 @@
                 },
                 "pbc": {
                     "type": "string",
-                    "default": "mol) PBC treatment (see help text for full description",
+                    "default": "mol",
                     "wf_prop": false,
-                    "description": ". ",
+                    "description": "PBC treatment (see help text for full description). ",
                     "enum": [
                         "none",
                         "mol",

@@ -328,9 +328,9 @@
                 },
                 "pbc": {
                     "type": "string",
-                    "default": "None) PBC treatment (see help text for full description",
+                    "default": null,
                     "wf_prop": false,
-                    "description": ". If not set, GROMACS uses none. ",
+                    "description": "PBC treatment (see help text for full description). If not set, GROMACS uses none. ",
                     "enum": [
                         "none",
                         "mol",
