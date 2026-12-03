@@ -192,6 +192,14 @@
             "exec": "cpptraj_image",
             "docs": "https://biobb-analysis.readthedocs.io/en/latest/ambertools.html#module-ambertools.cpptraj_image",
             "rest": true
+        },
+        {
+            "block": "CpptrajInput",
+            "tool": "Ambertools cpptraj",
+            "desc": "Wrapper of the Ambertools Cpptraj module for performing multiple analysis and trajectory operations of a given trajectory.",
+            "exec": "cpptraj_input",
+            "docs": "https://biobb-analysis.readthedocs.io/en/latest/ambertools.html#module-ambertools.cpptraj_input",
+            "rest": false
         }
     ],
     "dep_pypi": [
