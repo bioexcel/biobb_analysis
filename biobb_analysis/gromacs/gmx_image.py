@@ -93,7 +93,10 @@ class GMXImage(BiobbObject):
         self.fit = get_fit(self.properties, self.out_log, self.__class__.__name__)
         # If fitting provided, echo fit_selection
         if self.fit == 'none':
-            if self.center:
+            if self.center and self.pbc == 'cluster':
+                # trjconv asks for the clustering group, then the centering and the output groups
+                selections = self.cluster_selection + ' ' + self.center_selection + ' ' + self.output_selection
+            elif self.center:
                 selections = self.center_selection + ' ' + self.output_selection
             elif self.pbc == 'cluster':
                 selections = self.cluster_selection + ' ' + self.output_selection
