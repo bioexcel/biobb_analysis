@@ -47,7 +47,7 @@
                class="code sev- "><tt><i>7</i>     <span class="k">def</span><span class="w"> </span><span class="nf">setup_class</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span></tt>
             </div>
             <div id="l8"
-               class="code sev- "><tt><i>8</i>         <span class="n">fx</span><span class="o">.</span><span class="n">test_setup</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s1">&#39;gmx_rmsf&#39;</span><span class="p">)</span></tt>
+               class="code sev- "><tt><i>8</i>         <span class="n">fx</span><span class="o">.</span><span class="n">test_setup</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s1">'gmx_rmsf'</span><span class="p">)</span></tt>
             </div>
             <div id="l9"
                class="code sev- "><tt><i>9</i> &nbsp;</tt>
@@ -71,13 +71,13 @@
                class="code sev- "><tt><i>15</i>         <span class="n">gmx_rmsf</span><span class="p">(</span><span class="n">properties</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">properties</span><span class="p">,</span> <span class="o">**</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">)</span></tt>
             </div>
             <div id="l16"
-               class="code sev- "><tt><i>16</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">not_empty</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">&#39;output_xvg_path&#39;</span><span class="p">])</span></tt>
+               class="code sev- "><tt><i>16</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">not_empty</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">'output_xvg_path'</span><span class="p">])</span></tt>
             </div>
             <div id="l17"
-               class="code sev- "><tt><i>17</i>         <span class="k">if</span> <span class="n">platform</span><span class="o">.</span><span class="n">system</span><span class="p">()</span> <span class="o">==</span> <span class="s1">&#39;Darwin&#39;</span><span class="p">:</span></tt>
+               class="code sev- "><tt><i>17</i>         <span class="k">if</span> <span class="n">platform</span><span class="o">.</span><span class="n">system</span><span class="p">()</span> <span class="o">==</span> <span class="s1">'Darwin'</span><span class="p">:</span></tt>
             </div>
             <div id="l18"
-               class="code sev- "><tt><i>18</i>             <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">equal</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">&#39;output_xvg_path&#39;</span><span class="p">],</span> <span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">&#39;ref_output_xvg_path&#39;</span><span class="p">])</span></tt>
+               class="code sev- "><tt><i>18</i>             <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">equal</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">'output_xvg_path'</span><span class="p">],</span> <span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">'ref_output_xvg_path'</span><span class="p">])</span></tt>
             </div>
             
          </div>

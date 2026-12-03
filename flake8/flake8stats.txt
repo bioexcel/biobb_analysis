@@ -1,4 +1,2 @@
-5     E302 expected 2 blank lines, found 1
-1     W291 trailing whitespace
+4     E302 expected 2 blank lines, found 1
 2     W391 blank line at end of file
-4     W605 invalid escape sequence '\('

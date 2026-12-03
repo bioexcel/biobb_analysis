@@ -50,7 +50,7 @@
                class="code sev- "><tt><i>8</i>     <span class="k">def</span><span class="w"> </span><span class="nf">setup_class</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span></tt>
             </div>
             <div id="l9"
-               class="code sev- "><tt><i>9</i>         <span class="n">fx</span><span class="o">.</span><span class="n">test_setup</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s1">&#39;gmx_rmsf_docker&#39;</span><span class="p">)</span></tt>
+               class="code sev- "><tt><i>9</i>         <span class="n">fx</span><span class="o">.</span><span class="n">test_setup</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s1">'gmx_rmsf_docker'</span><span class="p">)</span></tt>
             </div>
             <div id="l10"
                class="code sev- "><tt><i>10</i> &nbsp;</tt>
@@ -74,10 +74,10 @@
                class="code sev- "><tt><i>16</i>         <span class="n">gmx_rmsf</span><span class="p">(</span><span class="n">properties</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">properties</span><span class="p">,</span> <span class="o">**</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">)</span></tt>
             </div>
             <div id="l17"
-               class="code sev- "><tt><i>17</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">not_empty</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">&#39;output_xvg_path&#39;</span><span class="p">])</span></tt>
+               class="code sev- "><tt><i>17</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">not_empty</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">'output_xvg_path'</span><span class="p">])</span></tt>
             </div>
             <div id="l18"
-               class="code sev- "><tt><i>18</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">equal</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">&#39;output_xvg_path&#39;</span><span class="p">],</span> <span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">&#39;ref_output_xvg_path&#39;</span><span class="p">])</span></tt>
+               class="code sev- "><tt><i>18</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">equal</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">'output_xvg_path'</span><span class="p">],</span> <span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">'ref_output_xvg_path'</span><span class="p">])</span></tt>
             </div>
             <div id="l19"
                class="code sev- "><tt><i>19</i> &nbsp;</tt>
@@ -92,7 +92,7 @@
                      </span>
                      Expected 2 blank lines, found 1</li>
                
-               </ul><tt><i>20</i> <span class="nd">@pytest</span><span class="o">.</span><span class="n">mark</span><span class="o">.</span><span class="n">skipif</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">platform</span> <span class="o">==</span> <span class="s1">&#39;darwin&#39;</span><span class="p">,</span> <span class="n">reason</span><span class="o">=</span><span class="s2">&quot;singularity not available on macOS&quot;</span><span class="p">)</span></tt>
+               </ul><tt><i>20</i> <span class="nd">@pytest</span><span class="o">.</span><span class="n">mark</span><span class="o">.</span><span class="n">skipif</span><span class="p">(</span><span class="n">sys</span><span class="o">.</span><span class="n">platform</span> <span class="o">==</span> <span class="s1">'darwin'</span><span class="p">,</span> <span class="n">reason</span><span class="o">=</span><span class="s2">"singularity not available on macOS"</span><span class="p">)</span></tt>
             </div>
             <div id="l21"
                class="code sev- "><tt><i>21</i> <span class="k">class</span><span class="w"> </span><span class="nc">TestGMXRmsfSingularity</span><span class="p">():</span></tt>
@@ -101,7 +101,7 @@
                class="code sev- "><tt><i>22</i>     <span class="k">def</span><span class="w"> </span><span class="nf">setup_class</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span></tt>
             </div>
             <div id="l23"
-               class="code sev- "><tt><i>23</i>         <span class="n">fx</span><span class="o">.</span><span class="n">test_setup</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s1">&#39;gmx_rmsf_singularity&#39;</span><span class="p">)</span></tt>
+               class="code sev- "><tt><i>23</i>         <span class="n">fx</span><span class="o">.</span><span class="n">test_setup</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="s1">'gmx_rmsf_singularity'</span><span class="p">)</span></tt>
             </div>
             <div id="l24"
                class="code sev- "><tt><i>24</i> &nbsp;</tt>
@@ -125,10 +125,10 @@
                class="code sev- "><tt><i>30</i>         <span class="n">gmx_rmsf</span><span class="p">(</span><span class="n">properties</span><span class="o">=</span><span class="bp">self</span><span class="o">.</span><span class="n">properties</span><span class="p">,</span> <span class="o">**</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">)</span></tt>
             </div>
             <div id="l31"
-               class="code sev- "><tt><i>31</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">not_empty</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">&#39;output_xvg_path&#39;</span><span class="p">])</span></tt>
+               class="code sev- "><tt><i>31</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">not_empty</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">'output_xvg_path'</span><span class="p">])</span></tt>
             </div>
             <div id="l32"
-               class="code sev- "><tt><i>32</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">equal</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">&#39;output_xvg_path&#39;</span><span class="p">],</span> <span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">&#39;ref_output_xvg_path&#39;</span><span class="p">])</span></tt>
+               class="code sev- "><tt><i>32</i>         <span class="k">assert</span> <span class="n">fx</span><span class="o">.</span><span class="n">equal</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">'output_xvg_path'</span><span class="p">],</span> <span class="bp">self</span><span class="o">.</span><span class="n">paths</span><span class="p">[</span><span class="s1">'ref_output_xvg_path'</span><span class="p">])</span></tt>
             </div>
             
          </div>
